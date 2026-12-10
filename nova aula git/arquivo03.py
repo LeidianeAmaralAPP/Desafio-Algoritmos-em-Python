@@ -1,6 +1,7 @@
 import unittest
-from src.manipulacao_strings import verificar_palindromo, concatenar_dados
-from src.operacoes_matematicas import calcular_media_ponderada, verificar_paridade
+
+from arquivo01 import concatenar_dados, verificar_palindromo
+from arquivo02 import calcular_media_ponderada, verificar_paridade
 
 
 class TestAlgoritmos(unittest.TestCase):
