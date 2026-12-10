@@ -12,19 +12,3 @@ Repositório desenvolvido como entrega do desafio prático da **DIO (Digital Inn
 - Estruturar um repositório limpo, testável e documentado no GitHub.
 
 ---
-
-## 📂 Arquitetura do Repositório
-
-```text
-├── src/
-│   ├── __init__.py
-│   ├── manipulacao_strings.py       # Algoritmos de limpeza, normalização e análise textual
-│   └── operacoes_matematicas.py     # Cálculos matemáticos e validações numéricas
-├── tests/
-│   ├── __init__.py
-│   └── test_algoritmos.py           # Suíte de testes unitários com unittest
-├── docs/
-│   └── diario_de_bordo_copilot.md   # Registro real das interações e refatorações feitas sobre a IA
-├── .gitignore
-└── README.md
-```
